@@ -5,7 +5,7 @@ VisualStudioVersion = 17.14.36202.13
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MusicSchool.Api", "MusicSchool.Api.csproj", "{1A2BA2F8-BB13-9439-688F-A3A199BA236B}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MusicSchool.Test", "..\MusicSchool.Test\MusicSchool.Test.csproj", "{110E478F-6C5C-4CBE-A02C-A7DCAB67ED71}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MusicSchool.Test", "MusicSchool.Test\MusicSchool.Test.csproj", "{2CED12B7-A0A8-486C-915A-6ED9D4881E7F}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -17,10 +17,10 @@ Global
 		{1A2BA2F8-BB13-9439-688F-A3A199BA236B}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{1A2BA2F8-BB13-9439-688F-A3A199BA236B}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{1A2BA2F8-BB13-9439-688F-A3A199BA236B}.Release|Any CPU.Build.0 = Release|Any CPU
-		{110E478F-6C5C-4CBE-A02C-A7DCAB67ED71}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{110E478F-6C5C-4CBE-A02C-A7DCAB67ED71}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{110E478F-6C5C-4CBE-A02C-A7DCAB67ED71}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{110E478F-6C5C-4CBE-A02C-A7DCAB67ED71}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2CED12B7-A0A8-486C-915A-6ED9D4881E7F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2CED12B7-A0A8-486C-915A-6ED9D4881E7F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2CED12B7-A0A8-486C-915A-6ED9D4881E7F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2CED12B7-A0A8-486C-915A-6ED9D4881E7F}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
